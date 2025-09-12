@@ -1,0 +1,9 @@
+[submodule "src/DynamixelSDK"]
+	path = src/DynamixelSDK
+	url = git@github.com:caesar-ROS/DynamixelSDK.git
+[submodule "src/turtlebot3"]
+	path = src/turtlebot3
+	url = git@github.com:caesar-ROS/turtlebot3.git
+[submodule "src/turtlebot3_msgs"]
+	path = src/turtlebot3_msgs
+	url = git@github.com:caesar-ROS/turtlebot3_msgs.git
